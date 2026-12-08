@@ -1,0 +1,20 @@
+{
+  "name": "evalarc",
+  "package": "evalarc",
+  "version": "1.0.0",
+  "title": "مكتبة evalarc — مكتبة evalarc للغة APL للغة APL",
+  "description": "مكتبة evalarc للغة APL. كلمات عربية للغة APL تلف حزمة evalarc.",
+  "entry": "evalarc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "evalarc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "evalarc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-evalarc"
+}
