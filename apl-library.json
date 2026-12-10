@@ -3,7 +3,7 @@
  "package": "evalarc",
  "version": "1.0.0",
  "title": "مكتبة evalarc للغة APL",
- "description": "مكتبة evalarc للغة APL. كلمات عربية للغة APL تلف حزمة evalarc.",
+ "description": "كشف تراجع أداء الوكلاء بأسماء عربية: عزل التشغيل وإرسال الطلبات.",
  "entry": "evalarc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
